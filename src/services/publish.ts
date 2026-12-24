@@ -45,7 +45,7 @@ export class Publish {
             throw new AppwriteException('Missing required parameter: "title"');
         }
 
-        const apiPath = '/eve/publish/action/';
+        const apiPath = '/api/publish/action/';
 
         // Convert Buffer or Blob to File for FormData
         let fileData: File;
@@ -123,7 +123,7 @@ export class Publish {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/publish/list/';
+        const apiPath = '/api/publish/list/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;
@@ -170,7 +170,7 @@ export class Publish {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/publish/action/';
+        const apiPath = '/api/publish/action/';
         const payload: Payload = {};
 
         payload['actor_id'] = actorId;

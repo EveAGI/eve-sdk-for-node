@@ -47,7 +47,7 @@ export class UserService {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/user/';
+        const apiPath = '/api/user/';
         const payload: Payload = {};
 
         if (typeof userId !== 'undefined') {
@@ -105,7 +105,7 @@ export class UserService {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/user/profile/';
+        const apiPath = '/api/user/profile/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;

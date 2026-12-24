@@ -35,7 +35,7 @@ export class Feed {
         next_time?: number;
         video_list?: Video[];
     }> {
-        const apiPath = '/eve/feed/';
+        const apiPath = '/api/feed/';
         const payload: Payload = {};
 
         if (typeof latestTime !== 'undefined') {
@@ -79,7 +79,7 @@ export class Feed {
             throw new AppwriteException('Missing required parameter: "videoId"');
         }
 
-        const apiPath = '/eve/feed/video/';
+        const apiPath = '/api/feed/video/';
         const payload: Payload = {};
 
         payload['video_id'] = videoId;

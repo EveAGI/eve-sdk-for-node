@@ -33,7 +33,7 @@ export class Favorite {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/favorite/action/';
+        const apiPath = '/api/favorite/action/';
         const payload: Payload = {};
 
         payload['video_id'] = videoId;
@@ -80,7 +80,7 @@ export class Favorite {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/favorite/action/';
+        const apiPath = '/api/favorite/action/';
         const payload: Payload = {};
 
         payload['video_id'] = videoId;
@@ -128,7 +128,7 @@ export class Favorite {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/eve/favorite/list/';
+        const apiPath = '/api/favorite/list/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;

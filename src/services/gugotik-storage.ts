@@ -25,7 +25,7 @@ export class GuGoTikStorage {
             throw new AppwriteException('Missing required parameter: "file"');
         }
 
-        const apiPath = '/eve/storage/upload/';
+        const apiPath = '/api/storage/upload/';
         const payload: Payload = {};
 
         payload['file'] = file;

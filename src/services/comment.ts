@@ -45,7 +45,7 @@ export class CommentService {
             throw new AppwriteException('Missing required parameter: "commentText"');
         }
 
-        const apiPath = `/eve/comment/${videoId}/`;
+        const apiPath = `/api/comment/${videoId}/`;
         const payload: Payload = {};
 
         payload['video_id'] = videoId;
@@ -97,7 +97,7 @@ export class CommentService {
             throw new AppwriteException('Missing required parameter: "commentId"');
         }
 
-        const apiPath = `/eve/comment/${videoId}/`;
+        const apiPath = `/api/comment/${videoId}/`;
         const payload: Payload = {};
 
         payload['video_id'] = videoId;
@@ -146,7 +146,7 @@ export class CommentService {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = `/eve/comment/${videoId}/list/`;
+        const apiPath = `/api/comment/${videoId}/list/`;
         const payload: Payload = {};
 
         payload['video_id'] = videoId;
@@ -194,7 +194,7 @@ export class CommentService {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = `/eve/comment/${videoId}/count/`;
+        const apiPath = `/api/comment/${videoId}/count/`;
         const payload: Payload = {};
 
         payload['video_id'] = videoId;
