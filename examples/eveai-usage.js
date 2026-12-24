@@ -8,7 +8,7 @@ const { Client, EveAITask, EveAIPayment, EveAIChat, EveAIProviderDiscovery } = r
 
 // Initialize client
 const client = new Client()
-    .setEndpoint('http://localhost:37000/v1/douyin')
+    .setEndpoint('http://localhost:37000/eve')
     .setToken('your-auth-token-here');
 
 // Initialize Eve.AI services

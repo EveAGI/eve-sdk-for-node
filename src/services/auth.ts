@@ -30,7 +30,7 @@ export class Auth {
             throw new AppwriteException('Missing required parameter: "password"');
         }
 
-        const apiPath = '/douyin/user/login/';
+        const apiPath = '/eve/user/login/';
         const payload: Payload = {};
 
         if (typeof username !== 'undefined') {
@@ -77,7 +77,7 @@ export class Auth {
             throw new AppwriteException('Missing required parameter: "password"');
         }
 
-        const apiPath = '/douyin/user/register/';
+        const apiPath = '/eve/user/register/';
         const payload: Payload = {};
 
         if (typeof username !== 'undefined') {

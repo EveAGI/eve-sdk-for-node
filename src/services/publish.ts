@@ -45,7 +45,7 @@ export class Publish {
             throw new AppwriteException('Missing required parameter: "title"');
         }
 
-        const apiPath = '/douyin/publish/action/';
+        const apiPath = '/eve/publish/action/';
 
         // Convert Buffer or Blob to File for FormData
         let fileData: File;
@@ -68,9 +68,10 @@ export class Publish {
 
         // Build FormData payload (data, token and title go in form body)
         const payload: Payload = {};
-        payload['data'] = fileData;
+        // The token goes first: the server checks it before it accepts the file.
         payload['token'] = token;
         payload['title'] = title;
+        payload['data'] = fileData;
 
         const apiHeaders: { [header: string]: string } = {
             'content-type': 'multipart/form-data',
@@ -122,7 +123,7 @@ export class Publish {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/publish/list/';
+        const apiPath = '/eve/publish/list/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;
@@ -169,7 +170,7 @@ export class Publish {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/publish/action/';
+        const apiPath = '/eve/publish/action/';
         const payload: Payload = {};
 
         payload['actor_id'] = actorId;

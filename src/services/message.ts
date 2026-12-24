@@ -44,7 +44,7 @@ export class MessageService {
             throw new AppwriteException('Missing required parameter: "content"');
         }
 
-        const apiPath = '/douyin/message/action/';
+        const apiPath = '/eve/message/action/';
         const payload: Payload = {};
 
         payload['to_user_id'] = toUserId;
@@ -94,7 +94,7 @@ export class MessageService {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/message/chat/';
+        const apiPath = '/eve/message/chat/';
         const payload: Payload = {};
 
         payload['to_user_id'] = toUserId;

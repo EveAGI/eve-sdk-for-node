@@ -33,7 +33,7 @@ export class Relation {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/relation/follow/';
+        const apiPath = '/eve/relation/follow/';
         const payload: Payload = {};
 
         payload['to_user_id'] = userId;
@@ -79,7 +79,7 @@ export class Relation {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/relation/unfollow/';
+        const apiPath = '/eve/relation/unfollow/';
         const payload: Payload = {};
 
         payload['to_user_id'] = userId;
@@ -126,7 +126,7 @@ export class Relation {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/relation/follow/list/';
+        const apiPath = '/eve/relation/follow/list/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;
@@ -174,7 +174,7 @@ export class Relation {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/relation/follower/list/';
+        const apiPath = '/eve/relation/follower/list/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;
@@ -222,7 +222,7 @@ export class Relation {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/relation/friend/list/';
+        const apiPath = '/eve/relation/friend/list/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;
@@ -268,7 +268,7 @@ export class Relation {
             throw new AppwriteException('Missing required parameter: "token"');
         }
 
-        const apiPath = '/douyin/relation/isFollow/';
+        const apiPath = '/eve/relation/isFollow/';
         const payload: Payload = {};
 
         payload['user_id'] = userId;
